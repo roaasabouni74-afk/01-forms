@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, deepskyblue, #a415a4);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    background-color: #fff;
+    padding: 50px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px #00000088;
+    width: 90%;
+    max-width: 750px;
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 26px;
+    background: linear-gradient(to right, #a415a4 30%, deepskyblue 40%, #a415a4, deepskyblue);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+
+ .row{
+    display: flex;
+    gap: 40px;
+    margin-bottom: 30px;
+    justify-content: space-between;
+ }
+
+
+ .inputbox{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 250px;
+ }
+
+ .inputbox input{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #fff;
+    outline: none;
+    color: black;
+    font-size: 1em;
+ }
+
+ .inputbox span{
+    position: absolute;
+    left: 0;
+    padding: 10px;
+    pointer-events: none;
+    font-size: 1em;
+    color: black;
+    text-transform: uppercase;
+    transition: 0.5s;
+ }
+
+ .inputbox input:valid ~ span
+ .inputbox input:focus ~ span{
+    color: #4ed9e6;
+    transform: translateX(10px) translateY(-10px);
+    font-size: 0.75em;
+    padding: 0 10px;
+    background-color: #fff;
+ }
+
+ .message{
+    flex: 1;
+ }
+
+ /* span{
+    font-size: 14px;
+    color: #000;
+    margin-bottom: 5px;
+    text-align: left;
+    } */
+
+ input, textarea{
+    border: none;
+    border-bottom: 1px solid #ddd;
+    padding: 8px 0;
+    outline: none;
+    font-size: 16px;
+    color: black;
+ }
+
+ span:focus{
+    color: #4ed9e6;
+ }
+
+input:focus{
+    border-bottom: 2px solid #4ed9e6;
+    color: #4ed9e6;
+ }
+
+ textarea{
+    resize: none;
+    height: 40px;
+ }
+
+ .btn{
+    background: linear-gradient(to right, deepskyblue, #a415a4);
+    color: #fff;
+    border: none;
+    padding: 12px 35px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 3px;
+    margin-top: 10px;
+    text-transform: uppercase;
+ }
+
+
+
